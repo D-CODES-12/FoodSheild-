@@ -5,7 +5,7 @@
 FoodShield is an AI-powered website designed to analyse the condition of fruits and vegetables and identify possible diseases or spoilage through image analysis.
 
 ## 🌐 Live Website
-Visit FoodShield
+Visit FoodShield - https://fshield.vercel.app/
 
 ## Features
 - Fruit and vegetable image upload
